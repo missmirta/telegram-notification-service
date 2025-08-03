@@ -1,0 +1,266 @@
+/* Base */
+
+body,
+body *:not(html):not(style):not(br):not(tr):not(code) {
+    box-sizing: border-box;
+    font-family: -apple-system, 'Inter', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+    position: relative;
+    font-weight: 500;
+}
+
+body {
+    -webkit-text-size-adjust: none;
+    background-color: #ffffff;
+    color: #1A1E25;
+    height: 100%;
+    line-height: 150%;
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    width: 100% !important;
+    max-width: 570px;
+}
+
+p,
+ul,
+ol,
+blockquote {
+    text-align: left;
+    margin-top: 0;
+}
+
+a {
+    color: #3695B2;
+    font-weight: 600;
+}
+
+a img {
+    border: none;
+}
+
+/* Typography */
+
+h1 {
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 130%;
+    margin: 0;
+    text-align: left;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 150%;
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: #3695B2;
+}
+
+h3 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 0;
+    text-align: left;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Layout */
+
+.wrapper {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 100%;
+    background-color: #FAFBFB;
+    margin: 0;
+    padding: 32px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.content {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+/* Header */
+
+.header {
+    padding: 0 0 32px 0;
+}
+
+.header h1 {
+    padding-left: 16px;
+}
+
+/* Logo */
+.logo {
+    height: 80px;
+    width: 80px;
+    display: block;
+}
+
+/* Body */
+
+.body {
+
+}
+
+.inner-body {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 570px;
+    /*box-shadow: 0 2px 0 rgba(0, 0, 150, 0.025), 2px 4px 0 rgba(0, 0, 150, 0.015);*/
+    padding: 0;
+}
+
+/* Subcopy */
+
+.subcopy {
+    border-top: 1px solid #e8e5ef;
+    margin-top: 25px;
+    padding-top: 25px;
+}
+
+.subcopy p {
+
+}
+
+/* Footer */
+
+.footer {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 570px;
+    margin: 0 auto;
+    padding: 36px 0 0 0;
+    font-size: 12px;
+    line-height: 16px;
+    color: #676D79;
+}
+
+.footer p {
+    margin-top: 0;
+    margin-bottom: 16px;
+    line-height: 150%;
+}
+
+.footer p:last-child {
+    margin-bottom: 0;
+}
+
+.footer a {
+}
+
+/* Tables */
+
+.table table {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 100%;
+    margin: 30px auto;
+    width: 100%;
+}
+
+.table th {
+    border-bottom: 1px solid #edeff2;
+    margin: 0;
+    padding-bottom: 8px;
+}
+
+.table td {
+    color: #74787e;
+    font-size: 15px;
+    line-height: 18px;
+    margin: 0;
+    padding: 10px 0;
+}
+
+.content-cell {
+}
+
+/* Buttons */
+
+.action {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 100%;
+    margin: 30px auto;
+    padding: 0;
+    text-align: center;
+    width: 100%;
+}
+
+.button {
+    -webkit-text-size-adjust: none;
+    border-radius: 8px;
+    color: #fff;
+    display: inline-block;
+    overflow: hidden;
+    text-decoration: none;
+    text-align: center;
+}
+
+.button-blue,
+.button-primary {
+    background-color: #2d3748;
+    border-bottom: 10px solid #2d3748;
+    border-left: 16px solid #2d3748;
+    border-right: 16px solid #2d3748;
+    border-top: 10px solid #2d3748;
+}
+
+.button-green,
+.button-success {
+    background-color: #3695B2;
+    border-bottom: 10px solid #3695B2;
+    border-left: 16px solid #3695B2;
+    border-right: 16px solid #3695B2;
+    border-top: 10px solid #3695B2;
+}
+
+.button-red,
+.button-error {
+    background-color: #e53e3e;
+    border-bottom: 10px solid #e53e3e;
+    border-left: 16px solid #e53e3e;
+    border-right: 16px solid #e53e3e;
+    border-top: 10px solid #e53e3e;
+}
+
+/* Panels */
+
+.panel {
+
+}
+
+.panel-content {
+
+}
+
+.panel-content p {
+
+}
+
+.panel-item {
+    padding: 0;
+}
+
+.panel-item p:last-of-type {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Utilities */
+
+.break-all {
+    word-break: break-all;
+}

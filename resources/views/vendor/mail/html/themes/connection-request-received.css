@@ -1,0 +1,214 @@
+/* Base */
+
+body,
+body *:not(html):not(style):not(br):not(tr):not(code) {
+    box-sizing: border-box;
+    font-family: -apple-system, 'Inter', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+    position: relative;
+    font-weight: 500;
+}
+
+body {
+    -webkit-text-size-adjust: none;
+    background-color: #ffffff;
+    color: #1A1E25;
+    height: 100%;
+    line-height: 150%;
+    font-size: 14px;
+    margin: 0 auto;
+    padding: 0;
+    width: 100% !important;
+    max-width: 570px;
+}
+
+p,
+ul,
+ol,
+blockquote {
+    text-align: left;
+    margin-top: 0;
+}
+
+a {
+    color: #3695B2;
+    font-weight: 600;
+}
+
+a img {
+    border: none;
+}
+
+/* Typography */
+h1 {
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 32px;
+}
+h2 {
+    font-size: 18px;
+    font-weight: 600;
+    text-align: left;
+    padding-bottom: 16px;
+}
+h4 {
+    width: 120px;
+    font-size: 14px;
+}
+p {
+    font-size: 14px;
+    color: #676d79;
+    font-weight: 400;
+    text-align: left;
+}
+a {
+    color: #3695b2;
+    text-decoration: none;
+}
+img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+/* Layout */
+
+.align-center {
+    text-align: center;
+}
+
+.wrapper {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 100%;
+    background-color: #F7FDFF;
+    margin: 0;
+    padding: 32px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.content {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.header h1 {
+    padding-left: 16px;
+}
+
+/* Logo */
+.logo {
+    height: 80px;
+    width: 80px;
+    display: block;
+}
+
+/* Body */
+
+.body {
+
+}
+
+/* Footer */
+
+.footer {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 570px;
+    margin: 0 auto;
+    padding: 36px 0 0 0;
+    font-size: 12px;
+    line-height: 16px;
+    color: #676D79;
+}
+
+.footer p {
+    margin-top: 0;
+    margin-bottom: 16px;
+    line-height: 150%;
+}
+
+.footer p:last-child {
+    margin-bottom: 0;
+}
+
+.footer a {
+}
+
+/* Tables */
+
+.table table {
+    -premailer-cellpadding: 0;
+    -premailer-cellspacing: 0;
+    -premailer-width: 100%;
+    margin: 30px auto;
+    width: 100%;
+}
+
+.table th {
+    border-bottom: 1px solid #edeff2;
+    margin: 0;
+    padding-bottom: 8px;
+}
+
+.table td {
+    color: #74787e;
+    font-size: 15px;
+    line-height: 18px;
+    margin: 0;
+    padding: 10px 0;
+}
+
+.inner-body {
+    background-color: #f7fdff;
+    padding: 24px;
+}
+.application-details {
+    background-color: #fff;
+    width: 100%;
+    padding: 20px 24px 24px;
+}
+.application-details tr > td {
+    font-size: 16px;
+    padding-bottom: 16px;
+    width: 50%;
+}
+.application-details tr > td:nth-child(odd) {
+    color: #676d79;
+    font-weight: 400;
+}
+.application-details tr > td:nth-child(even) {
+    font-weight: 600;
+}
+@media only screen and (max-width: 600px) {
+    .inner-body {
+        width: 100% !important;
+    }
+    h1 {
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+    h2 {
+        font-size: 16px;
+    }
+    h4 {
+        font-size: 13px;
+        margin-bottom: 24px;
+    }
+    p {
+        font-size: 15px;
+    }
+    img {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 8px;
+    }
+    .application-details tr > td {
+        font-size: 13px;
+    }
+}
